@@ -42,7 +42,6 @@ def ranking_parameters() -> RankingParameters:
         ),
         ratingFile="player-ranking.csv",
         ratingHistoryFile="player-ranking-history.csv",
-        ratingHistoryImage="player-ranking-history.png",
         ignoreWars=[],
         threeDayWars=[],
     )

@@ -59,13 +59,6 @@ and customize the remaining settings to your liking.
 
     Example usage:
         poetry run player-ranking
-        poetry run player-ranking -p
-        poetry run player-ranking --plot
-
-    Options:
-        -p --plot
-        Use this flag to enable plotting of the rating history.
-        The resulting image will be saved to the path specified in the properties.
 
 For Windows users, [PlayerRanking.bat](cli-client/PlayerRanking.bat) provides a convenient, double-clickable script
 to run through the common use case of updating the ranking, checking the results in Google Sheets,

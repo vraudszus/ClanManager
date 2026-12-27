@@ -34,7 +34,6 @@ googleSheets:
 
 ratingFile: "player-ranking.csv"
 ratingHistoryFile: "player-ranking-history.csv"
-ratingHistoryImage: "player-ranking-history.png"
 
 # Selected river races to ignore for the entire clan
 # The week counter starts from 0 each season

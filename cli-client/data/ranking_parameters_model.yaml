@@ -125,10 +125,6 @@ properties:
     description: "file to which the new rating should be appended"
     type: string
 
-  ratingHistoryImage:
-    description: "location for rating history graph"
-    type: string
-
   ignoreWars:
     description: "wars to ignore for the entire clan"
     type: array
@@ -146,7 +142,6 @@ required:
   - googleSheets
   - ratingFile
   - ratingHistoryFile
-  - ratingHistoryImage
   - ignoreWars
 
 additionalProperties: false

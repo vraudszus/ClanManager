@@ -38,7 +38,7 @@ def get_pending_promotions(
     return pending_promotions
 
 
-def perform_evaluation(plot: bool):
+def perform_evaluation():
     params: RankingParameters = RankingParameterValidator(
         open(ROOT_DIR / "ranking_parameters.yaml")
     ).validate()
@@ -68,10 +68,6 @@ def perform_evaluation(plot: bool):
     history_wrapper.append_rating_history(
         ROOT_DIR / params.ratingHistoryFile, performance["rating"]
     )
-    if plot:
-        history_wrapper.plot_rating_history(
-            ROOT_DIR / params.ratingHistoryFile, clan, ROOT_DIR / params.ratingHistoryImage
-        )
     pending_promotions: list[ClanMember] = get_pending_promotions(
         clan, war_log, params.promotionRequirements
     )

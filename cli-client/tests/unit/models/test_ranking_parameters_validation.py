@@ -36,7 +36,6 @@ def minimal_yaml_as_dict() -> dict[str, Any]:
         },
         "ratingFile": "file1",
         "ratingHistoryFile": "file2",
-        "ratingHistoryImage": "file3",
         "ignoreWars": [],
     }
 
@@ -96,7 +95,6 @@ def test_validate_with_minimal_yaml_succeeds(minimal_yaml_as_dict):
 
     assert actual.ratingFile == minimal_yaml_as_dict["ratingFile"]
     assert actual.ratingHistoryFile == minimal_yaml_as_dict["ratingHistoryFile"]
-    assert actual.ratingHistoryImage == minimal_yaml_as_dict["ratingHistoryImage"]
     assert actual.ignoreWars == minimal_yaml_as_dict["ignoreWars"]
 
 

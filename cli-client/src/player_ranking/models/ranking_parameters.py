@@ -78,5 +78,4 @@ class RankingParameters:
     googleSheets: GoogleSheets
     ratingFile: str
     ratingHistoryFile: str
-    ratingHistoryImage: str
     ignoreWars: List[str] = field(default_factory=list)
