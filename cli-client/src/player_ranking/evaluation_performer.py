@@ -220,9 +220,11 @@ class EvaluationPerformer:
 
         for player in self.clan.get_members():
             current_league = player.current_season_league_number
-            player.current_league = normalize(
-                current_league, current_league_max, current_league_min, 1000
-            )
+            player.current_league = 0  # default when player hasn't unlocked ranked
+            if current_league:
+                player.current_league = normalize(
+                    current_league, current_league_max, current_league_min, 1000
+                )
 
             # only grant points to players in the highest league
             player.current_trophies = 0
